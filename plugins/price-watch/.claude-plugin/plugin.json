@@ -1,0 +1,8 @@
+{
+  "name": "price-watch",
+  "version": "0.1.0",
+  "description": "Watch a product page for a price drop, or any page for a change (appointments, stock, announcements), and get notified. Polite: obeys robots.txt",
+  "author": { "name": "Not Just Vibes" },
+  "license": "MIT",
+  "keywords": ["price", "monitor", "alerts", "scheduled", "ntfy"]
+}

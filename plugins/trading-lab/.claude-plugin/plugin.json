@@ -1,0 +1,14 @@
+{
+  "name": "trading-lab",
+  "version": "0.1.0",
+  "description": "Tools for people who test trading ideas: catch lying backtests, a local trade journal from broker CSVs, and SEC filings as text. No advice, no order execution",
+  "author": { "name": "Not Just Vibes" },
+  "license": "MIT",
+  "keywords": ["trading", "backtest", "journal", "sec", "edgar", "mcp"],
+  "mcpServers": {
+    "trading-lab": {
+      "command": "uv",
+      "args": ["run", "--with", "mcp>=2.3,<3", "python", "${CLAUDE_PLUGIN_ROOT}/lab/server.py"]
+    }
+  }
+}

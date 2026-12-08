@@ -1,0 +1,8 @@
+{
+  "name": "voice-studio",
+  "version": "0.1.0",
+  "description": "ElevenLabs voice tools that never spend credits by surprise: narrate a screen recording with subtitles, turn a document into a two-host podcast, or listen to today's code changes",
+  "author": { "name": "Not Just Vibes" },
+  "license": "MIT",
+  "keywords": ["elevenlabs", "tts", "voice", "narration", "podcast", "subtitles", "ffmpeg"]
+}

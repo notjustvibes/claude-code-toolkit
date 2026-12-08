@@ -1,0 +1,8 @@
+{
+  "name": "carousel-maker",
+  "version": "0.1.0",
+  "description": "Turn a Markdown file into Instagram/LinkedIn carousel slides (PNG), with your brand colors, code blocks, and correct RTL for Arabic/Hebrew",
+  "author": { "name": "Not Just Vibes" },
+  "license": "MIT",
+  "keywords": ["instagram", "linkedin", "carousel", "content", "markdown", "png"]
+}

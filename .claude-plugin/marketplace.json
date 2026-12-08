@@ -1,0 +1,69 @@
+{
+  "name": "notjustvibes",
+  "description": "Claude Code plugins from Not Just Vibes: skills, hooks and MCP servers that were built and tested on real projects.",
+  "owner": {
+    "name": "Not Just Vibes"
+  },
+  "plugins": [
+    {
+      "name": "tdd-skills",
+      "source": "./plugins/tdd-skills",
+      "description": "8 skills for working test-first: test-first, bug-hunt, edge-cases, safe-refactor, review-diff, explain-code, write-readme, commit-message"
+    },
+    {
+      "name": "test-guard",
+      "source": "./plugins/test-guard",
+      "description": "Hooks: run your tests after every edit, and ask before Claude changes an existing test"
+    },
+    {
+      "name": "my-mcp",
+      "source": "./plugins/my-mcp",
+      "description": "A small personal MCP server: tasks and notes in one local JSON file"
+    },
+    {
+      "name": "compact-saver",
+      "source": "./plugins/compact-saver",
+      "description": "Hooks: save what matters before Claude Code compacts a session, and bring it back right after"
+    },
+    {
+      "name": "undo-guard",
+      "source": "./plugins/undo-guard",
+      "description": "Hook: back up every file before Claude Code edits or overwrites it, plus an undo skill"
+    },
+    {
+      "name": "rtl-kit",
+      "source": "./plugins/rtl-kit",
+      "description": "Make web UIs work in right-to-left languages: a skill and a linter for left/right CSS and Tailwind"
+    },
+    {
+      "name": "carousel-maker",
+      "source": "./plugins/carousel-maker",
+      "description": "Markdown to Instagram/LinkedIn carousel PNGs, with brand colors, code blocks and RTL support"
+    },
+    {
+      "name": "trading-lab",
+      "source": "./plugins/trading-lab",
+      "description": "Catch lying backtests, a local trade journal from broker CSVs, and SEC filings as text. No advice"
+    },
+    {
+      "name": "spend-scan",
+      "source": "./plugins/spend-scan",
+      "description": "Local analysis of bank and card CSV exports: categories, months, and forgotten subscriptions"
+    },
+    {
+      "name": "cv-tailor",
+      "source": "./plugins/cv-tailor",
+      "description": "Tailor a CV to a job ad without inventing anything: keyword coverage, an honesty check, and a PDF"
+    },
+    {
+      "name": "price-watch",
+      "source": "./plugins/price-watch",
+      "description": "Alerts when a price drops or a page changes. Obeys robots.txt"
+    },
+    {
+      "name": "voice-studio",
+      "source": "./plugins/voice-studio",
+      "description": "ElevenLabs narration, doc-to-podcast and diff briefings, with cost estimates, approval and caching"
+    }
+  ]
+}

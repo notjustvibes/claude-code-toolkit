@@ -1,0 +1,8 @@
+{
+  "name": "cv-tailor",
+  "version": "0.1.0",
+  "description": "Tailor your CV to a job ad without inventing anything: keyword coverage, a check that flags any new number or name, and a clean PDF",
+  "author": { "name": "Not Just Vibes" },
+  "license": "MIT",
+  "keywords": ["cv", "resume", "jobs", "career", "pdf"]
+}

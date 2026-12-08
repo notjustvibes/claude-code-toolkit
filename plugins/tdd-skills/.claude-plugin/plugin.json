@@ -1,0 +1,8 @@
+{
+  "name": "tdd-skills",
+  "version": "0.1.0",
+  "description": "8 skills for working test-first with Claude Code",
+  "author": { "name": "Not Just Vibes" },
+  "license": "MIT",
+  "keywords": ["skills", "tdd", "testing"]
+}

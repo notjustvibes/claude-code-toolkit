@@ -1,0 +1,8 @@
+{
+  "name": "rtl-kit",
+  "version": "0.1.0",
+  "description": "Make web UIs work in right-to-left languages (Arabic, Hebrew, Persian, Urdu): a skill plus a linter that flags left/right CSS and Tailwind",
+  "author": { "name": "Not Just Vibes" },
+  "license": "MIT",
+  "keywords": ["rtl", "i18n", "arabic", "hebrew", "persian", "css", "tailwind", "lint"]
+}

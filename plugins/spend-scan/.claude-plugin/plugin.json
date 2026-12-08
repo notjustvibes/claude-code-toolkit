@@ -1,0 +1,8 @@
+{
+  "name": "spend-scan",
+  "version": "0.1.0",
+  "description": "Where did the money go? Reads bank and credit card CSV exports locally, categorizes spending, and finds forgotten subscriptions",
+  "author": { "name": "Not Just Vibes" },
+  "license": "MIT",
+  "keywords": ["finance", "budget", "subscriptions", "csv", "privacy", "local"]
+}

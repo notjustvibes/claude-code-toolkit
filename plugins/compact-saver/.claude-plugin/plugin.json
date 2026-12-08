@@ -1,0 +1,8 @@
+{
+  "name": "compact-saver",
+  "version": "0.1.0",
+  "description": "Saves the important parts of a session before Claude Code compacts it, and brings them back right after",
+  "author": { "name": "Not Just Vibes" },
+  "license": "MIT",
+  "keywords": ["hooks", "compaction", "context", "memory"]
+}

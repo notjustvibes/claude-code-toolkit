@@ -1,0 +1,8 @@
+{
+  "name": "undo-guard",
+  "version": "0.1.0",
+  "description": "Backs up a file before Claude Code edits or overwrites it, so you can always get the previous version back",
+  "author": { "name": "Not Just Vibes" },
+  "license": "MIT",
+  "keywords": ["hooks", "backup", "undo", "safety"]
+}

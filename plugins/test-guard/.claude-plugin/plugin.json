@@ -1,0 +1,8 @@
+{
+  "name": "test-guard",
+  "version": "0.1.0",
+  "description": "Run tests after every edit, and ask before changing an existing test",
+  "author": { "name": "Not Just Vibes" },
+  "license": "MIT",
+  "keywords": ["hooks", "testing", "quality-gate"]
+}
